@@ -1,0 +1,82 @@
+.gradient-text {
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.mv-card { padding: 40px; }
+.mv-icon { font-size: 48px; margin-bottom: 20px; display: block; }
+.mv-card h2 { font-family: var(--font-display); font-size: 1.5rem; font-weight: 700; margin-bottom: 16px; }
+.mv-card p { color: var(--text-secondary); line-height: 1.8; }
+
+.value-card { padding: 28px; text-align: center; }
+.value-icon { font-size: 36px; margin-bottom: 16px; display: block; }
+.value-card h3 { font-family: var(--font-display); font-size: 1rem; font-weight: 700; margin-bottom: 10px; }
+.value-card p { font-size: 13px; color: var(--text-secondary); line-height: 1.7; }
+
+/* Timeline */
+.timeline { position: relative; padding: 20px 0; max-width: 900px; margin: 0 auto; }
+.tl-line {
+  position: absolute;
+  top: 0; bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  background: linear-gradient(to bottom, transparent, var(--color-primary), transparent);
+}
+.timeline-item {
+  display: flex;
+  justify-content: flex-end;
+  padding-right: calc(50% + 40px);
+  margin-bottom: 40px;
+  position: relative;
+}
+.timeline-item.right {
+  justify-content: flex-start;
+  padding-right: 0;
+  padding-left: calc(50% + 40px);
+}
+.tl-dot {
+  position: absolute;
+  left: 50%;
+  top: 24px;
+  transform: translateX(-50%);
+  width: 14px; height: 14px;
+  background: var(--color-primary);
+  border-radius: 50%;
+  border: 3px solid var(--color-bg);
+  box-shadow: 0 0 12px rgba(108,99,255,0.5);
+  z-index: 2;
+}
+.tl-content {
+  padding: 24px;
+  max-width: 340px;
+}
+.tl-year {
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--color-primary-light);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 8px;
+}
+.tl-content h3 {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.tl-content p { font-size: 13px; color: var(--text-secondary); line-height: 1.6; }
+
+@media (max-width: 700px) {
+  .tl-line { left: 20px; }
+  .timeline-item, .timeline-item.right {
+    padding-left: 60px;
+    padding-right: 0;
+    justify-content: flex-start;
+  }
+  .tl-dot { left: 20px; }
+  .tl-content { max-width: 100%; }
+}
